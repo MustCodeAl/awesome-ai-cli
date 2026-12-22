@@ -185,6 +185,17 @@ https://github.com/aovestdipaperino/tokensave
 
 https://www.rtk-ai.app/docs/
 
+### Claude Limit Saver
+
+**[Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver)** - Local zero-dependency Rust CLI that compresses prompts/context, estimates tokens, summarizes long chats and tracks usage budgets so Claude limits last longer. Install: `cargo install claude-limit-saver`.
+
+**Licensing:** MIT (Open Source)
+
+**Benefits:**
+- Runs locally with no network or API key
+- Prompt compression, log deduplication and JSON compaction
+- Token estimation and budget tracking
+
 ## Contributing
 
 Contributions are welcome! Please read the [contribution guidelines](CONTRIBUTING.md) first.
